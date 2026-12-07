@@ -1,7 +1,5 @@
 # Utilisation de l’IA — TP 3 REST
 
-J’ai demandé à l’IA de réaliser le TP 3. Elle a préparé le projet Maven, écrit le service REST et le bonus, exécuté les tests sur Payara avec Gemini, puis créé et poussé les quatre commits. Ce fichier a également été mis en forme avec l’IA.
-
 ## 1. Chemin trop long lors du commit Git
 
 - **Problème rencontré** — Le projet compilait, mais `git add` refusait `GuideTouristiqueResource.java` avec le message `Filename too long`.
