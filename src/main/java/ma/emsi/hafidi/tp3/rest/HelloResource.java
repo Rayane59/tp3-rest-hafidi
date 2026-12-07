@@ -10,6 +10,6 @@ public class HelloResource {
     @GET
     @Produces(MediaType.TEXT_PLAIN)
     public String hello() {
-        return "Hello, World!";
+        return "Le service REST du TP 3 de Rayane Hafidi fonctionne.";
     }
 }
